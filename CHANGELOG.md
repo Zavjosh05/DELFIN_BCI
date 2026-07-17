@@ -12,6 +12,16 @@ cambios se agrupan por fecha de trabajo.
 
 ---
 
+## [2026-07-17]
+
+### Cambiado
+- **La aplicación arranca maximizada**: la ventana principal ahora se abre ocupando toda la
+  pantalla (`showMaximized`), conservando la barra de título y los controles de ventana (no
+  es la pantalla completa sin bordes, que se sigue usando solo para la vista del brazo).
+  Cubierto por `launch_smoke`.
+
+---
+
 ## [2026-07-16]
 
 ### Corregido / reforzado

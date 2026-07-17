@@ -716,4 +716,5 @@ respeta los canales excluidos —mismos nombres, colores y canales que «Anális
 `control_online_smoke` (control en tiempo real: la clasificación corre fuera del hilo
 de la interfaz sin encimar ventanas, la retención sostiene y repite la acción
 confirmada, el umbral de confianza filtra, y al detener se descartan las ventanas
-rezagadas sin tocar la salida ya cerrada).
+rezagadas sin tocar la salida ya cerrada),
+`launch_smoke` (la app arranca maximizada: `app.main` usa `showMaximized`).

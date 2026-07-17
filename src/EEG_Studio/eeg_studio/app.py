@@ -28,7 +28,7 @@ def main() -> int:
     apply_dark_theme(app)
 
     window = MainWindow()
-    window.show()
+    window.showMaximized()          # arrancar ocupando toda la pantalla
     return app.exec()
 
 
